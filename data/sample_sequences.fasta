@@ -1,0 +1,10 @@
+>Gene1
+ATGCGCATTA
+>Gene2
+ATCGGCTA
+>Gene3
+GGGCCCAAAT
+>Gene4_with_N
+ATGCNNTA
+>InvalidGene
+ATCGXYZ
