@@ -2,10 +2,10 @@ import os
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
-from fasta_reader import read_fasta_file
-from validation import validate_dna_sequence
-from statistics_calculator import calculate_sequence_statistics, find_longest_and_shortest_sequences
-from sequence_operations import get_complement_sequence, get_reverse_complement_sequence
+from _1_fasta_reader import read_fasta_file
+from _2_validation import validate_dna_sequence
+from _3_statistics_calculator import calculate_sequence_statistics, find_longest_and_shortest_sequences
+from _4_sequence_operations import get_complement_sequence, get_reverse_complement_sequence
 from motif_search import search_motif_on_both_strands
 from report_generator import export_text_report, export_csv_report
 
